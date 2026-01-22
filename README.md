@@ -2,6 +2,8 @@
 
 **Author:** Lucas Ferreira da Silva
 **Date:** 22 Jan 2026
+**YouTube Video**: [https://youtu.be/caU0XnesTNA](https://youtu.be/caU0XnesTNA)
+
 
 ---
 
